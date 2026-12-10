@@ -18,3 +18,8 @@ Open http://localhost:3000. The demo starts with a product catalog and an empty 
 - Order dates and Khata settlements: reproduced and covered by characterization tests. The fixes remain pending.
 
 Run all tests with `node --test`. See the [architecture diagram](docs/architecture.svg) for the module map and order flow.
+
+## Workshop documentation
+
+- [Workshop handover report (PDF)](docs/workshop-handover.pdf)
+- [Build with Codex certificate of completion](docs/certificate-of-completion.png)
